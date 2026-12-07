@@ -25,3 +25,22 @@ Week 12 Causal Inference: Observational Data powerpoint
 We learned how observational data can be used to study relationships between different exposures and health outcomes when randomized clinical trials are not possible. We also discussed confounding variables and different methods used to control for them, such as regression and matching.
 Week 13  Best Practices and Careers in Data Science powerpoint
 the powerpoint discusses career opportunities in data science and how to look for internships and jobs, especially in healthcare and biotechnology. I  learned about using GitHub, terminal commands, and AI tools to make coding and managing projects easier and making files on github to present to future employers
+
+ Repository Organization
+
+My repository contains the assignments and coding exercises I completed throughout DSC110. Most of my work is saved as Jupyter Notebook files, which I used with Google Colab.
+
+- **SQL:** Contains my SQL assignments and practice working with databases.
+- **Python:** Contains my introductory Python exercises and coding assignments.
+- **Data Cleaning and Summarization:** Includes my work with the NHANES dataset, Pandas, and data cleaning.
+- **Data Visualization:** Contains my assignments related to creating and understanding data visualizations.
+- **Prediction:** Includes my assignments on data preparation, building machine learning models, and evaluating model performance.
+- **Other Jupyter Notebooks:** Contain additional coding exercises and practice from throughout the semester.
+
+ What I Took Away From This Course
+
+Overall, this course helped me understand how data science can be applied to healthcare and how important it is when analyzing patient information and health outcomes. I also gained experience using Python, SQL, Tableau, and GitHub, which are tools I can continue using in future healthcare and research opportunities.
+
+## AI Use Disclosure
+
+I used ChatGPT (GPT-6) to help organize my course summaries and improve grammar and wording. My prompt was to summarize the topics covered throughout DSC110 using my course presentations and my own written explanations. I reviewed the content to make sure it reflected what I learned throughout the semester.
